@@ -44,6 +44,7 @@ nav_order: 6
   <ul>
     <li>National Scholarship, 2026</li>
     <li>Top Reviewer, NeurIPS, 2026</li>
+    <li>Merit Student, ShanghaiTech University, 2026</li>
     <li>Outstanding Student, ShanghaiTech University, 2025</li>
   </ul>
 </ul>
