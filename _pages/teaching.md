@@ -29,7 +29,7 @@ nav_order: 6
     <li><a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>, December 6–12, 2026, International Convention Centre, Sydney, Australia</li>
   </ul>
 
- <li><strong>Conference Reviewer</strong></li>
+  <li><strong>Conference Reviewer</strong></li>
   <ul>
     <li>ICCV 2025 Workshop</li>
     <li>AAAI 2026, 2027</li>
@@ -38,6 +38,12 @@ nav_order: 6
     <li>CVPR 2026</li>
     <li>ECCV 2026</li>
     <li>NeurIPS 2026</li>
+    <li>ICML 2027</li>
+  </ul>
+
+  <li><strong>Journal Reviewer</strong></li>
+  <ul>
+    <li>TRL 2027</li>
   </ul>
 
   <li><strong>Awards</strong></li>
